@@ -1,0 +1,1 @@
+{"mappings":"ACCA,2BAIA","sources":["index.bfcad03f.css","src/style.css"],"sourcesContent":["html {\n  box-sizing: border-box;\n}\n\nbody {\n  margin: 0;\n}\n/*# sourceMappingURL=index.bfcad03f.css.map */\n","/* add styles here */\nhtml {\n  box-sizing: border-box;\n}\n\nbody {\n  margin: 0;\n}\n\n"],"names":[],"version":3,"file":"index.bfcad03f.css.map"}
